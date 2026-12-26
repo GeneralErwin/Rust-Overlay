@@ -1,0 +1,22 @@
+# Edit these values, then restart Rust Overlay.
+[overlay]
+x = 24
+y = 24
+width = 250
+opacity = 235
+refresh_ms = 1000
+
+[metrics]
+fps = true
+frametime = true
+cpu_usage = true
+cpu_temperature = false
+gpu_usage = true
+gpu_temperature = true
+ram_usage = true
+input_latency = false
+
+[telemetry]
+# Optional PresentMon CSV output path. Leave unset until you configure PresentMon.
+# FPS/frame time are read from MsBetweenPresents / msBetweenPresents columns.
+presentmon_csv = ""
